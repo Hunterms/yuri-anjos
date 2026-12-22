@@ -13,44 +13,59 @@
 <body>
 <header id="topo"></header>
 <main>
-<section class="cab">
+<section class="cab sec amarelo" style="padding-bottom:clamp(60px,8vw,110px)">
   <div class="w">
     <p class="migalha"><a href="index.html">Início</a> / Relatos</p>
-    <p class="olho">Comece por aqui</p>
-    <h1>Quem passou <em>conta.</em></h1>
-    <p class="lead">No Instagram, os relatos ocupam quatro destaques. Aqui eles ficam organizados por tipo de atendimento, com a autorização de quem escreveu.</p>
+    <p class="olho">Relatos</p>
+    <div class="destaque-relato">
+      <h1 style="margin:0">Quem passou <em>conta.</em></h1>
+      <div class="contexto"><b>De onde vêm</b>Dos destaques Relatos 1 a 4 do Instagram do Yuri, guardados desde 2019. São mais de 90 mensagens. Aqui estão trechos, sem o nome de quem escreveu.</div>
+    </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="w">
-    <p class="olho">Mapa astral</p>
-    <div class="relatos" style="margin-bottom:64px">
-      <figure class="relato vazio-relato rv"><blockquote>Relato a colher do destaque Relatos 1.</blockquote><cite>Nome · cidade</cite></figure>
-      <figure class="relato vazio-relato rv" data-d="100"><blockquote>Relato a colher do destaque Relatos 2.</blockquote><cite>Nome · cidade</cite></figure>
-      <figure class="relato vazio-relato rv" data-d="200"><blockquote>Relato a colher do destaque Relatos 3.</blockquote><cite>Nome · cidade</cite></figure>
+    <div class="filtros" role="group" aria-label="Filtrar relatos">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="consulta" aria-pressed="false">Consultas</button>
+      <button type="button" data-f="ritual" aria-pressed="false">Rituais e limpeza</button>
+      <button type="button" data-f="curso" aria-pressed="false">Cursos</button>
+      <button type="button" data-f="fora" aria-pressed="false">De fora do Brasil</button>
     </div>
-    <p class="olho">Rituais</p>
-    <div class="relatos" style="margin-bottom:64px">
-      <figure class="relato vazio-relato rv"><blockquote>Relato de quem fez a abertura de caminhos.</blockquote><cite>Nome · cidade</cite></figure>
-      <figure class="relato vazio-relato rv" data-d="100"><blockquote>Relato de quem fez brilho e magnetismo.</blockquote><cite>Nome · cidade</cite></figure>
-      <figure class="relato vazio-relato rv" data-d="200"><blockquote>Relato de quem fez energização.</blockquote><cite>Nome · cidade</cite></figure>
+    <div class="relatos-colunas">
+      <figure class="relato grande sol-r" data-tipo="curso"><blockquote>Hoje, depois de 8 meses desempregada, recebi a proposta de trabalho que tanto desejei, no momento em que eu mais precisava.</blockquote><figcaption><b>Canal da Manifestação</b></figcaption></figure>
+      <figure class="relato" data-tipo="consulta"><blockquote>Em pouco mais de uma hora de consulta, você tocou no ponto exato que eu precisava e falou várias outras coisas que são verdade sobre mim. Confio de olhos fechados.</blockquote><figcaption><b>Consulta</b></figcaption></figure>
+      <figure class="relato noite-r" data-tipo="fora"><blockquote>Na consulta eu não tinha data para vir à Inglaterra, e você me disse que me via aqui antes de junho, no frio. Estou na Inglaterra, num friozinho bom.</blockquote><figcaption><b>Consulta</b><span>Lancaster, Inglaterra</span></figcaption></figure>
+      <figure class="relato" data-tipo="ritual"><blockquote>É incrível como as coisas já se movimentaram. Minha agenda da semana que vem estava vazia e agora já está quase toda ocupada.</blockquote><figcaption><b>Análise e limpeza energética</b></figcaption></figure>
+      <figure class="relato" data-tipo="ritual"><blockquote>Estava esperando havia um mês um dinheiro que tinha para receber. Hoje recebi a notícia de que ele vai ser liberado na semana que vem.</blockquote><figcaption><b>Ritual de Ganesha</b></figcaption></figure>
+      <figure class="relato" data-tipo="ritual"><blockquote>Mandei alguns currículos, confesso que não muitos. Fiz uma entrevista, numa empresa que eu já namorava há alguns anos, e passei no mesmo dia.</blockquote><figcaption><b>Oração da prosperidade</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Eu tava com receio de gastar o que não tinha, até você falar que o dinheiro é seu amigo. Consegui um trabalho fixo na área em que quero crescer.</blockquote><figcaption><b>TED</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Eu me inscrevi na Chaves de Cristo e ontem recebi um aumento no trabalho.</blockquote><figcaption><b>Chaves de Cristo</b></figcaption></figure>
+      <figure class="relato noite-r" data-tipo="ritual"><blockquote>Ontem recebi a ligação de uma recrutadora com uma vaga extra que vai complementar minha renda. Seus rituais são sempre maravilhosos e sérios.</blockquote><figcaption><b>Ritual de Ganesha</b></figcaption></figure>
+      <figure class="relato" data-tipo="ritual"><blockquote>Participei do Ritual de Ganesha e minha energia deu uma reviravolta. De lá pra cá tenho fechado muitos contratos de trabalho.</blockquote><figcaption><b>Ritual de Ganesha</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Mudei minha forma de pensar, a minha energia e o meu posicionamento sobre a vida.</blockquote><figcaption><b>TED</b></figcaption></figure>
+      <figure class="relato" data-tipo="consulta"><blockquote>Em 2017 comecei a cuidar mais do lado espiritual. Em 2018 me dei de aniversário uma consulta holística, e de lá pra cá tudo está tomando seu lugar.</blockquote><figcaption><b>Consulta holística</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Recebi uma promoção no trabalho aplicando uma das lições aprendidas no TED.</blockquote><figcaption><b>TED</b></figcaption></figure>
+      <figure class="relato" data-tipo="consulta"><blockquote>Procurei atendimento para minha filha, e as mudanças foram muito interessantes e intensas.</blockquote><figcaption><b>Atendimento</b></figcaption></figure>
+      <figure class="relato noite-r" data-tipo="curso"><blockquote>Te conheci na Semana do Despertar. Estou no Plano Despertar. Você transmite sem colocar medo na espiritualidade.</blockquote><figcaption><b>Semana e Plano Despertar</b></figcaption></figure>
+      <figure class="relato" data-tipo="consulta"><blockquote>Excelente seu atendimento, estou encantada!</blockquote><figcaption><b>Mapa astral online</b></figcaption></figure>
+      <figure class="relato" data-tipo="ritual"><blockquote>Consegui um novo trabalho, em home office. Nem fiz um mês.</blockquote><figcaption><b>Energização</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Ter conhecido teu trabalho em 2020 foi um dos maiores presentes. Aprendi contigo sobre autonomia e religiosidade, sobre anjos, xamanismo e ervas.</blockquote><figcaption><b>Aluna desde 2020</b></figcaption></figure>
+      <figure class="relato sol-r" data-tipo="curso"><blockquote>Já comprei o curso dos anjos e já comecei a assistir. Estou amando.</blockquote><figcaption><b>Os 72 Anjos</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Despertar espiritualmente no meio de tantas crenças enraizadas é uma escolha diária.</blockquote><figcaption><b>Semana do Despertar</b></figcaption></figure>
+      <figure class="relato" data-tipo="curso"><blockquote>Aluna do curso de xamanismo que se formou e hoje faz parte do clã.</blockquote><figcaption><b>Xamanismo</b><span>legenda do Yuri</span></figcaption></figure>
+      <figure class="relato" data-tipo="ritual"><blockquote>Comecei 2026 nessa jornada de me reerguer.</blockquote><figcaption><b>Povo cigano</b></figcaption></figure>
     </div>
-    <p class="olho">De fora do Brasil</p>
-    <div class="relatos">
-      <figure class="relato vazio-relato rv"><blockquote>Relato dos destaques USA.</blockquote><cite>Nome · Estados Unidos</cite></figure>
-      <figure class="relato vazio-relato rv" data-d="100"><blockquote>Relato dos destaques Paris.</blockquote><cite>Nome · França</cite></figure>
-      <figure class="relato vazio-relato rv" data-d="200"><blockquote>Relato dos destaques Londres.</blockquote><cite>Nome · Inglaterra</cite></figure>
-    </div>
+    <p class="pequeno" style="margin-top:24px">Trechos das mensagens, encurtados para caber. As mensagens inteiras continuam nos destaques do Instagram.</p>
   </div>
 </section>
 
-<section class="chamada osso">
-  <img class="halo" src="img/halo.svg" alt="">
+<section class="chamada osso" data-sol>
   <div class="w">
-    <h2>Quer ser <em>o próximo relato?</em></h2>
-    <p class="lead">A agenda das próximas três semanas está aberta.</p>
-    <div class="acoes"><a class="btn" href="atendimentos.html#agenda">Ver horários</a><a class="btn vazio" href="https://www.instagram.com/yuridemelo_/" target="_blank" rel="noopener">Ver os destaques</a></div>
+    <p class="olho centro">Sua vez</p>
+    <h2>A próxima mensagem <em>pode ser a sua.</em></h2>
+    <div class="acoes"><a class="btn" href="atendimentos.html#agenda">Agendar atendimento <span class="ir" aria-hidden="true">→</span></a><a class="btn vazio" href="../">Descobrir meu anjo</a></div>
   </div>
 </section>
 </main>

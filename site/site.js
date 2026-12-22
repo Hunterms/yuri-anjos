@@ -9,10 +9,13 @@ const CASA = {
   diasAFrente: 21,
 };
 
-const SOL = '<svg class="sol" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="13" fill="#f2d35b" stroke="#141414" stroke-width="2"/><circle cx="32" cy="32" r="2.6" fill="#141414"/><g stroke="#141414" stroke-width="2.4" stroke-linecap="round">' +
-  Array.from({length: 12}, (_, i) => { const a = i * Math.PI / 6, r1 = 19, r2 = i % 2 ? 25 : 29; return `<line x1="${32 + r1 * Math.cos(a)}" y1="${32 + r1 * Math.sin(a)}" x2="${32 + r2 * Math.cos(a)}" y2="${32 + r2 * Math.sin(a)}"/>`; }).join('') + '</g></svg>';
+// O logo é o que ele usa nos destaques: anel preto com ponto, sobre amarelo #FFDE59.
+const SOL = '<svg class="sol" viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="75" fill="#ffde59"/><circle cx="75" cy="75" r="27.5" fill="none" stroke="#121212" stroke-width="5"/><circle cx="75" cy="75" r="4.6" fill="#121212"/></svg>';
+// O mesmo sol em escala de cenário, com o anel que se desenha.
+const SOL_GRANDE = '<svg class="sol-grande" viewBox="0 0 200 200" aria-hidden="true"><circle class="anel" pathLength="1" cx="100" cy="100" r="92" stroke-width=".45"/><circle cx="100" cy="100" r="60" stroke-width=".25" opacity=".6"/><circle class="ponto" cx="100" cy="100" r="2.2"/></svg>';
+document.querySelectorAll('[data-sol]').forEach(el => el.insertAdjacentHTML('afterbegin', SOL_GRANDE));
 
-const PAGINAS = [['atendimentos.html', 'Atendimentos'], ['rituais.html', 'Rituais'], ['cursos.html', 'Cursos'], ['relatos.html', 'Relatos'], ['sobre.html', 'Sobre']];
+const PAGINAS = [['index.html', 'Início'], ['atendimentos.html', 'Atendimentos'], ['rituais.html', 'Rituais'], ['cursos.html', 'Cursos'], ['relatos.html', 'Relatos'], ['sobre.html', 'Sobre']];
 const aqui = location.pathname.split('/').pop() || 'index.html';
 
 function wa(texto) {
@@ -28,7 +31,7 @@ if (topo) {
   topo.innerHTML = `<div class="w">
     <a class="marca" href="index.html">${SOL}<span><b>Yuri de Melo</b><small>Cura &amp; Consciência</small></span></a>
     <nav id="menu-links">${PAGINAS.map(([h, t]) => `<a href="${h}"${h === aqui ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
-    <a class="btn peq" href="atendimentos.html#agenda">Agendar</a>
+    <a class="btn peq" href="atendimentos.html#agenda">Agendar <span class="ir" aria-hidden="true">→</span></a>
     <button class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-links"><i></i><i></i></button>
   </div>`;
   const b = topo.querySelector('.menu');
@@ -43,12 +46,12 @@ const pe = document.getElementById('pe');
 if (pe) {
   pe.className = 'pe';
   pe.innerHTML = `<div class="w"><div class="grade">
-    <div><a class="marca" href="index.html">${SOL}<span><b>Yuri de Melo</b><small style="color:#8b887f">Cura &amp; Consciência</small></span></a>
-      <p style="margin-top:18px;max-width:34ch">Astrologia, tarô e prosperidade. Alunos e pacientes em mais de 19 países.</p></div>
+    <div><a class="marca" href="index.html">${SOL}<span><b>Yuri de Melo</b><small>Cura &amp; Consciência</small></span></a>
+      <p style="margin-top:20px;max-width:34ch">Astrologia, tarô e prosperidade, com alunos e pacientes em mais de 19 países.</p></div>
     <div><h4>Atender</h4><a href="atendimentos.html">Atendimentos</a><a href="rituais.html">Rituais</a><a href="atendimentos.html#agenda">Agenda</a></div>
     <div><h4>Aprender</h4><a href="../">Descubra seu anjo</a><a href="cursos.html">Os 72 Anjos</a><a href="cursos.html#asteroides">Asteroides e divindades</a></div>
-    <div><h4>Falar</h4><a href="${CASA.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${wa('Olá, Yuri!')}">WhatsApp</a><a href="relatos.html">Relatos</a></div>
-  </div><div class="baixo"><span>© ${new Date().getFullYear()} Yuri de Melo</span><span>Atendimento online para o mundo todo</span></div></div>`;
+    <div><h4>Falar</h4><a href="${CASA.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${wa('Olá, Yuri!')}">WhatsApp</a><a href="relatos.html">Relatos</a><a href="sobre.html">História</a></div>
+  </div><p class="assinatura" aria-hidden="true">${SOL}Yuri de Melo</p><div class="baixo"><span>© ${new Date().getFullYear()} Yuri de Melo</span><span>Atendimento online, de qualquer fuso</span></div></div>`;
 }
 
 // aparecer ao rolar
@@ -155,3 +158,16 @@ if (ag) {
 // links de WhatsApp declarados no HTML
 document.querySelectorAll('[data-wa]').forEach(a => a.href = wa(a.dataset.wa));
 document.querySelectorAll('[data-checkout]').forEach(a => { if (CASA.checkoutCurso) a.href = CASA.checkoutCurso; });
+
+// trilho de relatos: setas
+document.querySelectorAll('[data-trilho]').forEach(nav => {
+  const t = document.getElementById(nav.dataset.trilho);
+  nav.querySelectorAll('button').forEach(b => b.onclick = () => t.scrollBy({left: (+b.dataset.d) * t.clientWidth * .8, behavior: 'smooth'}));
+});
+
+// filtro de relatos por tipo
+const filtros = document.querySelector('.filtros');
+if (filtros) filtros.querySelectorAll('button').forEach(b => b.onclick = () => {
+  filtros.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.relatos-colunas .relato').forEach(r => r.hidden = b.dataset.f !== 'todos' && r.dataset.tipo !== b.dataset.f);
+});
