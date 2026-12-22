@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="img/sol.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header id="topo"></header>
@@ -17,8 +17,8 @@
   <div class="w dividido">
     <div>
       <p class="migalha"><a href="index.html">Início</a> / Atendimentos</p>
-      <p class="olho">Online, para o mundo todo</p>
-      <h1>Atendimentos <em>individuais.</em></h1>
+      
+      <h1>Atendimentos individuais</h1>
       <p class="lead">Três formatos, todos por vídeo. Escolha abaixo, marque o horário e a confirmação chega no seu WhatsApp.</p>
       <div class="acoes"><a class="btn" href="#agenda">Ir para a agenda</a></div>
     </div>
@@ -30,24 +30,24 @@
   <div class="w">
     <div class="cartoes">
       <article class="cartao rv" id="mapa">
-        <div class="num"><span>i.</span><span>Vídeo, 1h30</span></div>
+        
         <h3>Mapa astral</h3>
-        <p>A leitura completa do céu do seu nascimento. Personalidade, talentos, o que se repete na sua vida e o que os trânsitos de agora estão ativando.</p>
-        <ul><li><span>Precisa de</span>data, hora e cidade</li><li><span>Recebe</span>gravação da sessão</li><li><span>Valor</span><span class="def">a definir</span></li></ul>
+        <p>O céu do dia em que você nasceu, lido com calma: talentos, padrões que se repetem e o que os trânsitos de agora estão mexendo.</p>
+        <dl><div><dt>Duração</dt><dd>1h30</dd></div><div><dt>Você traz</dt><dd>data, hora e cidade</dd></div><div><dt>Valor</dt><dd><span class="def">sob consulta</span></dd></div></dl>
         <a class="btn peq" href="?s=mapa#agenda">Escolher horário</a>
       </article>
       <article class="cartao rv" data-d="100" id="taro">
-        <div class="num"><span>ii.</span><span>Vídeo, 1h</span></div>
+        
         <h3>Tarô</h3>
-        <p>Para uma pergunta concreta. As cartas mostram o que está em jogo, o que está escondido e o passo seguinte.</p>
-        <ul><li><span>Precisa de</span>a sua pergunta</li><li><span>Recebe</span>foto das tiragens</li><li><span>Valor</span><span class="def">a definir</span></li></ul>
+        <p>Para uma pergunta concreta. As cartas mostram o que está em jogo e qual pode ser o próximo passo.</p>
+        <dl><div><dt>Duração</dt><dd>1h</dd></div><div><dt>Você traz</dt><dd>a sua pergunta</dd></div><div><dt>Valor</dt><dd><span class="def">sob consulta</span></dd></div></dl>
         <a class="btn peq" href="?s=taro#agenda">Escolher horário</a>
       </article>
       <article class="cartao rv" data-d="200" id="prosperidade">
-        <div class="num"><span>iii.</span><span>Vídeo, 2h</span></div>
+        
         <h3>Prosperidade</h3>
-        <p>Mapa e tarô olhando só para dinheiro e trabalho. Onde a energia trava, o que repetir e o que largar.</p>
-        <ul><li><span>Precisa de</span>data, hora e cidade</li><li><span>Recebe</span>gravação e plano de 30 dias</li><li><span>Valor</span><span class="def">a definir</span></li></ul>
+        <p>Mapa e tarô olhando só para dinheiro e trabalho, para ver onde a energia trava.</p>
+        <dl><div><dt>Duração</dt><dd>2h</dd></div><div><dt>Você traz</dt><dd>data, hora e cidade</dd></div><div><dt>Valor</dt><dd><span class="def">sob consulta</span></dd></div></dl>
         <a class="btn peq" href="?s=prosperidade#agenda">Escolher horário</a>
       </article>
     </div>
@@ -56,12 +56,11 @@
 
 <section class="sec osso">
   <div class="w">
-    <p class="olho rv">Como funciona</p>
-    <h2 class="rv" style="margin-bottom:40px">Três passos <em>e pronto.</em></h2>
+    <h2 class="rv" style="margin-bottom:40px">Como funciona</h2>
     <div class="passos">
       <div class="rv"><h3>Você escolhe</h3><p>O atendimento, o dia e o horário, aqui embaixo. O horário é o de Brasília.</p></div>
       <div class="rv" data-d="100"><h3>O Yuri confirma</h3><p>A mensagem chega pronta no WhatsApp dele. Ele responde com o link de pagamento e o horário fica seu.</p></div>
-      <div class="rv" data-d="200"><h3>Vocês conversam</h3><p>No dia, o link da chamada chega por mensagem. Vale anotar: muito do que aparece só faz sentido semanas depois.</p></div>
+      <div class="rv" data-d="200"><h3>Vocês conversam</h3><p>No dia marcado, o link da chamada chega por mensagem.</p></div>
     </div>
   </div>
 </section>
@@ -69,7 +68,7 @@
 <section class="sec" id="agenda">
   <div class="w">
     <div class="topo">
-      <div><p class="olho">Agenda</p><h2>Marque o <em>seu horário.</em></h2></div>
+      <div><h2>Marque o seu horário</h2></div>
       <p class="lead">Próximas três semanas. Não achou um horário bom? Chame no WhatsApp.</p>
     </div>
     <div class="agenda" id="agenda-app">
@@ -77,9 +76,9 @@
         <div class="etapa">
           <h3><span class="n">1</span>Qual atendimento?</h3>
           <div class="opcoes">
-            <button type="button" class="op" data-id="mapa" data-nome="Mapa astral" aria-pressed="false"><span>Mapa astral<small>Vídeo, 1h30</small></span><span class="def">a definir</span></button>
-            <button type="button" class="op" data-id="taro" data-nome="Tarô" aria-pressed="false"><span>Tarô<small>Vídeo, 1h</small></span><span class="def">a definir</span></button>
-            <button type="button" class="op" data-id="prosperidade" data-nome="Sessão de prosperidade" aria-pressed="false"><span>Prosperidade<small>Vídeo, 2h</small></span><span class="def">a definir</span></button>
+            <button type="button" class="op" data-id="mapa" data-nome="Mapa astral" aria-pressed="false"><span>Mapa astral<small>Vídeo, 1h30</small></span><span class="def">sob consulta</span></button>
+            <button type="button" class="op" data-id="taro" data-nome="Tarô" aria-pressed="false"><span>Tarô<small>Vídeo, 1h</small></span><span class="def">sob consulta</span></button>
+            <button type="button" class="op" data-id="prosperidade" data-nome="Sessão de prosperidade" aria-pressed="false"><span>Prosperidade<small>Vídeo, 2h</small></span><span class="def">sob consulta</span></button>
           </div>
         </div>
         <div class="etapa">
@@ -105,18 +104,17 @@
 
 <section class="sec osso">
   <div class="w">
-    <p class="olho">Perguntas</p>
-    <h2 style="margin-bottom:36px">Sobre os atendimentos.</h2>
+    <h2 style="margin-bottom:36px">Perguntas frequentes</h2>
     <div class="perguntas">
       <details><summary>Não sei minha hora de nascimento. E agora?</summary><p>Dá para fazer tarô normalmente. Para o mapa, o Yuri pode trabalhar com o horário aproximado, mas algumas partes ficam de fora. Conte isso na mensagem.</p></details>
-      <details><summary>A sessão fica gravada?</summary><p>Mapa e prosperidade, sim: você recebe a gravação. O tarô não é gravado, mas você recebe a foto das tiragens.</p></details>
-      <details><summary>Moro fora do Brasil. Consigo pagar?</summary><p>Consegue. O Yuri manda um link que aceita cartão internacional.</p></details>
+      
+      <details><summary>Moro fora do Brasil. Consigo pagar?</summary><p>Consegue. O Yuri combina a forma de pagamento com você pelo WhatsApp.</p></details>
       <details><summary>E se eu precisar remarcar?</summary><p>Avise com 24 horas de antecedência pelo WhatsApp e escolha outro horário.</p></details>
     </div>
   </div>
 </section>
 </main>
 <footer id="pe"></footer>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=5"></script>
 </body>
 </html>

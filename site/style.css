@@ -250,6 +250,8 @@ a:hover .seta::after,a.seta:hover::after{transform:translateX(5px)}
 
 /* chamada final */
 .chamada{text-align:center;padding:clamp(96px,13vw,170px) 0;position:relative;overflow:hidden;isolation:isolate}
+.chamada .halo{position:absolute;left:50%;top:50%;width:min(780px,120vw);aspect-ratio:1;translate:-50% -50%;z-index:-1;opacity:.6;animation:gira 90s linear infinite}
+@keyframes gira{to{rotate:360deg}}
 .chamada .sol-grande{width:min(680px,110vw);left:50%;top:50%;translate:-50% -50%;opacity:.16;z-index:-1}
 .chamada h2{max-width:15ch;margin:0 auto .3em}
 .chamada .lead{margin:0 auto}
@@ -371,3 +373,25 @@ a:hover .seta::after,a.seta:hover::after{transform:translateX(5px)}
 /* números dentro de coluna estreita: duas por linha */
 .dividido .numeros{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
 .trilho{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 90px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 90px),transparent)}
+/* centralização: parágrafo centrado não herda o limite de 62ch à esquerda */
+.olho.centro{max-width:none}
+.hero .lead,.chamada .lead{margin-left:auto;margin-right:auto}
+.chamada h2{max-width:20ch}
+.destaque-relato blockquote::before{margin-bottom:-6px}
+.destaque-relato{align-items:center}
+.apolo .sol-grande{right:-36%;top:40%}
+/* revisão: valor como texto, sem placa; títulos mais contidos */
+.def{font:inherit;color:var(--cinza);background:none;padding:0;letter-spacing:0;text-transform:none;border-radius:0}
+.op .def{font-size:14px}
+.preco{font:400 30px/1.2 var(--serif);margin:8px 0 6px}
+h2{font-size:clamp(34px,4.2vw,54px)}
+.cartao h3{margin-top:6px}
+.programa q{margin-bottom:0}
+.passos>div::before{content:counter(p,decimal-leading-zero);font-size:34px;color:var(--fraco)}
+.paises b{font-size:clamp(22px,2vw,28px);white-space:nowrap}
+@media(max-width:600px){
+  .olho{letter-spacing:.18em}
+  .olho.centro::before,.olho.centro::after{display:none}
+  .hero .acoes .btn,.chamada .acoes .btn{width:100%}
+  .apolo .sol-grande{opacity:.14}
+}
